@@ -1,0 +1,19 @@
+INVOICE
+
+Brightline Web Studio
+hello@brightlinestudio.co.uk
+Sole trader — not VAT registered
+
+Invoice no: BWS-2025-0098
+Date: 12/03/2025
+Bill to: A. Mason Joinery
+
+Description                              Amount
+-------------------------------------------------
+Website maintenance retainer (March)     450.00
+Domain renewal (mason-joinery.co.uk)      14.00
+-------------------------------------------------
+Amount due:                             £464.00
+
+Payment terms: 14 days
+Bank transfer: sort 04-00-04  acc 12345678

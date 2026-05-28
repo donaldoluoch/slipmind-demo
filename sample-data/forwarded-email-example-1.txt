@@ -1,0 +1,20 @@
+From: Jordan Lee <jordan.lee@example.com>
+To: receipts@slipmind-demo.app
+Subject: Fwd: Your Toolstation order TS-88421
+Date: Mon, 5 May 2025 09:14:00 +0100
+
+Forwarding this for the books.
+
+---------- Forwarded message ----------
+From: Toolstation <orders@toolstation.com>
+Subject: Your Toolstation order TS-88421
+
+Hi Jordan,
+
+Thanks for your order. Your VAT invoice is attached as a PDF.
+
+Order total: £72.30
+Estimated delivery: 7 May 2025
+
+Please see the attached invoice for the full VAT breakdown.
+Toolstation — Trade prices, trade quality.
